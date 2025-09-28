@@ -8,11 +8,33 @@ body {
 
 .header {
     background-color: #1f2937;
-
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    max-height: 32px;
 }
 
-.links {
+.header_logo{ 
+    font-size: 24px;
+}
 
+/* .links {
+    display: flex;
+    justify-content: space-between;
+} */
+
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
 }
 
 .container {
