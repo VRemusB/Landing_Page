@@ -143,15 +143,28 @@ h3 {
 }
 
 .banner {
-
+    display: flex;
+    height: 100px;
+    width: 800px;
+    background-color: #3882f6;
+    margin: 60px 80px;
+    padding: 20px 40px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .banner_left {
-
+    display: flex;
+    flex-direction: column;
 }
 
 .sign_up_banner {
-
+    width: 100px;
+    height: 20px;
+    padding: 8px;
+    background-color: transparent;
+    margin: white solid;
 }
 
 .footer {
