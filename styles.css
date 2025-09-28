@@ -1,12 +1,14 @@
 body {
     font-family: "Roboto", 'Times New Roman', Times, serif;
     flex-flow: column wrap;
+    align-items: center;
     justify-content: center;
     min-width: 75%;
 }
 
 .header {
     background-color: #1f2937;
+
 }
 
 .links {
