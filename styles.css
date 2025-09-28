@@ -1,5 +1,8 @@
 body {
-
+    font-family: "Roboto", 'Times New Roman', Times, serif;
+    flex-flow: column wrap;
+    justify-content: center;
+    min-width: 75%;
 }
 
 .header {
@@ -23,7 +26,7 @@ body {
 }
 
 .sign_up {
-    
+
 }
 
 .section_2 {
