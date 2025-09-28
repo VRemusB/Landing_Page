@@ -44,7 +44,7 @@ a {
 }
 
 .section_1 {
-
+    display: flex;
 }
 
 .intro {
@@ -56,7 +56,7 @@ a {
 }
 
 .section_2 {
-    
+    display: flex;
 }
 
 h3 {
@@ -80,7 +80,7 @@ h3 {
 }
 
 .section_3 {
-    
+    display: flex;
 }
 
 .quote {
@@ -92,7 +92,7 @@ h3 {
 }
 
 .section_4 {
-    
+    display: flex;
 }
 
 .banner {
